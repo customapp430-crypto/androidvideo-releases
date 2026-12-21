@@ -1,7 +1,7 @@
 {
-  "versionCode": 384,
-  "versionName": "2.2.244",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.244/AndroidVideo.apk",
-  "changelog": "• Arreglo: los servidores de vimeos (LaMovie, Hackstore) daban error 403 al reproducir.\n• Firma nueva: desinstala la versión anterior antes de instalar esta.",
+  "versionCode": 385,
+  "versionName": "2.2.245",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.245/AndroidVideo.apk",
+  "changelog": "• Nuevo source: XuperTV (portal \"Magis\") — pelis, series, anime e infantil con protocolo cifrado 3DES, sesión anónima y fallback de semillas para el bloqueo regional. Arranca desactivado.\n• Hook directStreamHeaders en ContentSource para streams que exigen headers del CDN (Xuper).\n• fix(player): enviar X-XVS-Playback a vimeos para evitar el 403.\n• fix(vidaa): devolver el foco al volver del detalle y decodificar entidades HTML.\n• chore(release): mudanza a la cuenta customapp430-crypto.",
   "required": false
 }
