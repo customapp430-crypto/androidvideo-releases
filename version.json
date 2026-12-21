@@ -1,0 +1,7 @@
+{
+  "versionCode": 384,
+  "versionName": "2.2.244",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.244/AndroidVideo.apk",
+  "changelog": "• Arreglo: los servidores de vimeos (LaMovie, Hackstore) daban error 403 al reproducir.\n• Firma nueva: desinstala la versión anterior antes de instalar esta.",
+  "required": false
+}
