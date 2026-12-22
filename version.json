@@ -1,7 +1,7 @@
 {
-  "versionCode": 389,
-  "versionName": "2.2.249",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.249/AndroidVideo.apk",
-  "changelog": "v2.2.249\n\n• Reactivación de kwa: el sync vuelve a traer el catálogo completo. Se adjunta el proof nativo del catálogo en el POST /api/sync; antes el server devolvía un catálogo degradado/decoy a los clientes sin proof.",
+  "versionCode": 390,
+  "versionName": "2.2.250",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.250/AndroidVideo.apk",
+  "changelog": "v2.2.250\n\n• Kwai: las series ya muestran todos sus episodios. Al abrir Kwai se descarga una vez el catálogo completo (~8 MB) y se importa en la base local; antes /api/sync sólo entregaba los episodios más recientes (ventana de ~165), por eso las series nuevas aparecían con 2-3 capítulos.\n• Incluye el fix de sync con proof nativo (el server ya no devuelve el catálogo decoy).",
   "required": false
 }
