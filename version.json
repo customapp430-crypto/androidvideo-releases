@@ -1,7 +1,7 @@
 {
-  "versionCode": 388,
-  "versionName": "2.2.248",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.248/AndroidVideo.apk",
-  "changelog": "v2.2.248\n\n• Animé (Kawaii): reproducción reactivada. El servidor cambió su esquema de enlaces y la app no resolvía los videos; se reimplementó el nuevo esquema (sin la librería nativa).",
+  "versionCode": 389,
+  "versionName": "2.2.249",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.249/AndroidVideo.apk",
+  "changelog": "v2.2.249\n\n• Reactivación de kwa: el sync vuelve a traer el catálogo completo. Se adjunta el proof nativo del catálogo en el POST /api/sync; antes el server devolvía un catálogo degradado/decoy a los clientes sin proof.",
   "required": false
 }
