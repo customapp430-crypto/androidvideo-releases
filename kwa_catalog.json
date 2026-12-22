@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "generated": "2026-12-22",
+  "source": "apiv2.kawaiianimes.app catalog snapshot (full history)",
+  "file": "kwa_catalog.db.gz",
+  "gzip": { "sha256": "d35f2e553a377b381616a928bb0949d8bb5ebc954896d19ce3abc786b0fe35af", "bytes": 8428672 },
+  "db": { "sha256": "a64df5a1aa0801e67a42a6db939d47ca77290e1de7faf2c9ef80afea5d3528d5", "bytes": 28606464 },
+  "counts": { "animes": 2397, "episodes": 37491, "players": 163930, "servers": 4 }
+}
