@@ -1,7 +1,7 @@
 {
-  "versionCode": 391,
-  "versionName": "2.2.251",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.251/AndroidVideo.apk",
-  "changelog": "• Inicio: al subir hacia el tope ya no da el salto brusco hacia abajo; 'Continuar viendo' queda visible en todos los sources",
+  "versionCode": 392,
+  "versionName": "2.2.252",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.252/AndroidVideo.apk",
+  "changelog": "• Inicio: arreglado el esqueleto de carga que quedaba pegado al volver al tope en el teléfono",
   "required": false
 }
