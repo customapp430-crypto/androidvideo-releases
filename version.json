@@ -1,7 +1,7 @@
 {
-  "versionCode": 392,
-  "versionName": "2.2.252",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.252/AndroidVideo.apk",
-  "changelog": "• Inicio: arreglado el esqueleto de carga que quedaba pegado al volver al tope en el teléfono",
+  "versionCode": 393,
+  "versionName": "2.2.253",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.253/AndroidVideo.apk",
+  "changelog": "• Las cuentas IPTV que se renuevan vuelven a aparecer solas\n• Las cuentas vencidas o deshabilitadas se archivan con su motivo\n• Mejoras en la extracción de vimeos, videoapp y voe",
   "required": false
 }
