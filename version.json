@@ -1,7 +1,7 @@
 {
-  "versionCode": 393,
-  "versionName": "2.2.253",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.253/AndroidVideo.apk",
-  "changelog": "• Las cuentas IPTV que se renuevan vuelven a aparecer solas\n• Las cuentas vencidas o deshabilitadas se archivan con su motivo\n• Mejoras en la extracción de vimeos, videoapp y voe",
+  "versionCode": 394,
+  "versionName": "2.2.254",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.254/AndroidVideo.apk",
+  "changelog": "• Listas M3U: se incorporan solas desde Telegram (portal latino nuevo) y se archivan cuando mueren — se ocultan del selector y reaparecen solas si la lista revive.\n• Guía inmersiva: filtro de país coherente con los espejos (no se cuelan canales de otras regiones).\n• Worker: guía liviana (en vivo) varias veces al día desacoplada de los catálogos pesados (vod/series); más liviana en la Raspberry.\n• Rendimiento: diccionario de canales con desalojo LRU y caché de catálogos entre corridas.\n• Infra del worker en la Raspberry: sondeo y archivado de cuentas y listas, incorporación de espejos, panel de control y lector de Telegram.",
   "required": false
 }
