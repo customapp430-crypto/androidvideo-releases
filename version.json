@@ -1,7 +1,7 @@
 {
-  "versionCode": 394,
-  "versionName": "2.2.254",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.254/AndroidVideo.apk",
-  "changelog": "• Listas M3U: se incorporan solas desde Telegram (portal latino nuevo) y se archivan cuando mueren — se ocultan del selector y reaparecen solas si la lista revive.\n• Guía inmersiva: filtro de país coherente con los espejos (no se cuelan canales de otras regiones).\n• Worker: guía liviana (en vivo) varias veces al día desacoplada de los catálogos pesados (vod/series); más liviana en la Raspberry.\n• Rendimiento: diccionario de canales con desalojo LRU y caché de catálogos entre corridas.\n• Infra del worker en la Raspberry: sondeo y archivado de cuentas y listas, incorporación de espejos, panel de control y lector de Telegram.",
+  "versionCode": 395,
+  "versionName": "2.2.255",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.255/AndroidVideo.apk",
+  "changelog": "v2.2.255\n\n• Kawaii: los servidores Gamma (clon de VOE) y Epsilon (LuluStream) se resuelven por HTTP en ~2 s, sin cargar el WebView.\n• Jkanime: el m3u8 del jkplayer se obtiene por HTTP.\n• Cuevana3: dominio nuevo (cuevana3d.pro); los servidores del intermediario se decodifican al embed directo y LuluStream va primero.\n• Extractor HTTP: reconoce VOE y LuluStream por el contenido en hosts desconocidos (si no, sigue el WebView).\n• Worker: archiva una M3U al primer fallo; filtro \"latino\" de la sonda más estricto.",
   "required": false
 }
