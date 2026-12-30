@@ -1,7 +1,7 @@
 {
-  "versionCode": 395,
-  "versionName": "2.2.255",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.255/AndroidVideo.apk",
-  "changelog": "v2.2.255\n\n• Kawaii: los servidores Gamma (clon de VOE) y Epsilon (LuluStream) se resuelven por HTTP en ~2 s, sin cargar el WebView.\n• Jkanime: el m3u8 del jkplayer se obtiene por HTTP.\n• Cuevana3: dominio nuevo (cuevana3d.pro); los servidores del intermediario se decodifican al embed directo y LuluStream va primero.\n• Extractor HTTP: reconoce VOE y LuluStream por el contenido en hosts desconocidos (si no, sigue el WebView).\n• Worker: archiva una M3U al primer fallo; filtro \"latino\" de la sonda más estricto.",
+  "versionCode": 396,
+  "versionName": "2.2.256",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.256/AndroidVideo.apk",
+  "changelog": "Nueva versión 2.2.256",
   "required": false
 }
