@@ -1,7 +1,7 @@
 {
-  "versionCode": 396,
-  "versionName": "2.2.256",
-  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.256/AndroidVideo.apk",
-  "changelog": "Nueva versión 2.2.256",
+  "versionCode": 397,
+  "versionName": "2.2.257",
+  "apkUrl": "https://github.com/customapp430-crypto/androidvideo-releases/releases/download/v2.2.257/AndroidVideo.apk",
+  "changelog": "v2.2.257\n\n• mega.nz y transfer.it: descarga y reproducción directa (sin apps externas).\n• Reproductor: selector de calidad que lee las calidades reales del stream.\n• Reproducción HLS más fluida (prefetch de segmentos, menos cortes).\n• Mejoras de memoria y del worker de listas (anti-duplicados y anti-volcados).",
   "required": false
 }
